@@ -1,0 +1,20 @@
+site_name: Guías del servidor CS2
+site_url: https://mauroaltamirano-dev.github.io/cs2-server-docs/
+repo_url: https://github.com/mauroaltamirano-dev/cs2-server-docs
+repo_name: mauroaltamirano-dev/cs2-server-docs
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+
+nav:
+  - Inicio: index.md
+  - Comandos del servidor: COMANDOS_SERVER.md
+  - Comandos para scrims: COMANDOS_SCRIMS.md
+
+plugins:
+  - search

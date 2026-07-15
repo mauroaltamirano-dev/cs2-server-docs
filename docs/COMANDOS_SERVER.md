@@ -4,9 +4,10 @@ Esta guía reúne los comandos generales para conectarse, cambiar el modo del se
 
 ## Entrar y empezar a entrenar
 
-Conectarse con IP:
+Configurar la contraseña y conectarse con IP desde la consola de CS2:
 
 ```text
+password tuki26
 connect 190.17.107.4:27015
 ```
 

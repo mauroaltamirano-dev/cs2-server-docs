@@ -7,6 +7,7 @@ Esta guía reúne los comandos de MatchZy para partidos, scrims y práctica de u
 1. Conectarse al servidor desde la consola de CS2:
 
    ```text
+   password tuki26
    connect 190.17.107.4:27015
    ```
 

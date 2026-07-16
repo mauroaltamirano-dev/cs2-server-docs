@@ -15,6 +15,7 @@ nav:
   - Inicio: index.md
   - Comandos del servidor: COMANDOS_SERVER.md
   - Comandos para scrims: COMANDOS_SCRIMS.md
+  - Crear granadas y lineups: GRANADAS_MATCHZY.md
 
 plugins:
   - search

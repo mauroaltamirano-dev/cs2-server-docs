@@ -43,7 +43,7 @@ Si hay varias granadas en el mismo lugar, se abre un menú para elegir cuál car
 
 ```text
 .globalnades
-.savenade smoke_puerta Jumpthrow desde puerta
+.savenade smoke_puerta "Jumpthrow desde puerta"
 .globalnades
 ```
 
@@ -87,6 +87,49 @@ Recordá desactivar `.globalnades` al terminar.
 | `.throwindex <i> <j> ...` | Repite una o varias entradas del historial. |
 | `.delay <segundos>` | Cambia el retraso de la granada lanzada más recientemente. |
 | `.timer` | Inicia el cronómetro; al repetirlo, lo detiene y muestra el tiempo. |
+
+### Bindear teclas de granadas
+
+Los binds usan los comandos de consola con el prefijo `css_`. Reemplazá `TECLA` por la tecla que quieras usar:
+
+```text
+bind "TECLA" "css_rethrow"
+```
+
+Por ejemplo, para repetir la última granada con `mouse5`:
+
+```text
+bind "mouse5" "css_rethrow"
+```
+
+| Comando de consola | Para qué sirve |
+| --- | --- |
+| `css_rethrow` | Repite la última granada. |
+| `css_rethrowsmoke` | Repite el último humo. |
+| `css_rethrowflash` | Repite la última cegadora. |
+| `css_rethrownade` | Repite la última granada HE. |
+| `css_rethrowmolotov` | Repite el último molotov. |
+| `css_rethrowdecoy` | Repite el último señuelo. |
+| `css_last` | Vuelve a la posición y al ángulo del último lanzamiento. |
+| `css_back <índice>` | Vuelve a una posición del historial. |
+| `css_throwindex <n>` | Repite una granada concreta del historial. |
+| `css_lastindex` | Muestra el último índice. |
+| `css_delay <segundos>` | Añade una demora a la última granada. |
+| `css_savenade` | Guarda la posición actual. |
+| `css_loadnade <nombre>` | Carga una referencia guardada. |
+| `css_listnades` | Lista las referencias disponibles. |
+| `css_deletenade <nombre>` | Elimina una referencia guardada. |
+| `css_traj` | Activa o desactiva la trayectoria. |
+| `css_clear` | Limpia las granadas activas. |
+
+Para practicar una misma lineup rápidamente, podés combinar estos binds:
+
+```text
+bind "mouse5" "css_rethrow"
+bind "mouse4" "css_last"
+```
+
+Primero tirá la granada. Después, `mouse5` la reproduce y `mouse4` te devuelve a la posición desde donde la lanzaste.
 
 ### Repetir varias granadas a la vez
 

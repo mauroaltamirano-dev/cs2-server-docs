@@ -11,11 +11,13 @@ Esta guía reúne los comandos de MatchZy para partidos, scrims y práctica de u
    connect 190.17.107.4:27015
    ```
 
-2. Escribir `!modo matchzy` en el **chat del juego** y esperar que el mapa se reinicie.
+2. Escribir `!matchzy` en el **chat del juego** y esperar que el mapa se reinicie.
 
 ## MatchZy
 
-Usar `!modo matchzy` para cargarlo. MatchZy acepta estos comandos con `.` y, en la mayoría de los casos, también con `!` (por ejemplo, `.ready` o `!ready`).
+Usar `!matchzy` para cargarlo. MatchZy acepta estos comandos con `.` y, en la mayoría de los casos, también con `!` (por ejemplo, `.ready` o `!ready`).
+
+TukiServerCore no registra `!prac`. Dentro de MatchZy, ese nombre puede pertenecer al flujo de práctica propio del plugin; la forma documentada y sin ambigüedad es `.prac` o `.tactics`.
 
 ### Durante un partido
 
@@ -65,25 +67,9 @@ Un administrador inicia este modo con `.prac`. Después se pueden usar estos com
 
 #### Granadas y posiciones guardadas
 
-| Comando | Para qué sirve |
-| --- | --- |
-| `.savenade <nombre> [descripción]` (`.sn`) | Guarda una alineación de granada. |
-| `.loadnade <nombre>` | Carga una alineación guardada. |
-| `.deletenade <nombre>` (`.dn`) | Elimina una alineación guardada. |
-| `.importnade <código>` (`.in`) | Importa una alineación mediante su código. |
-| `.listnades [filtro]` (`.lin`) | Lista todas las alineaciones o sólo las que coinciden con el filtro. |
-| `.rethrow` (`.rt`) | Repite la última granada lanzada. |
-| `.timer` | Inicia el cronómetro; al repetirlo, lo detiene y muestra el tiempo. |
-| `.last` | Vuelve a la posición desde la que se lanzó la última granada. |
-| `.back <número>` | Vuelve a una posición del historial de granadas. |
-| `.delay <segundos>` | Asigna un retraso a la última granada para `.rethrow` o `.throwindex`. |
-| `.throwindex <índice> [índice...]` | Lanza una o varias granadas del historial; por ejemplo, `.throwindex 1 2`. |
-| `.lastindex` | Muestra el índice de la última granada lanzada. |
-| `.rethrowsmoke` | Repite el último humo. |
-| `.rethrownade` | Repite la última granada HE. |
-| `.rethrowflash` | Repite la última cegadora. |
-| `.rethrowmolotov` | Repite el último molotov. |
-| `.rethrowdecoy` | Repite el último señuelo. |
+La guía [Granadas y lineups con MatchZy](GRANADAS_MATCHZY.md) reúne el flujo completo: marcadores globales con **E**, guardado y eliminación para administradores, historial, retrasos y repetición de varias granadas.
+
+Comandos rápidos: `.listnades`, `.loadnade`, `.rethrow`, `.last`, `.savepos` y `.loadpos`.
 
 ### Administración de MatchZy
 

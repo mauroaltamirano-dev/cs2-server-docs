@@ -23,17 +23,19 @@ Escribir en el **chat**.
 
 | Comando | Para qué sirve |
 | --- | --- |
-| `!modo default` | Vuelve al modo normal y desactiva los plugins de entrenamiento. |
-| `!modo matchzy` | Reinicia el mapa y carga MatchZy para partidos o scrims. |
-| `!modo prac` | Reinicia el mapa y carga Practice Rounds. |
-| `!modo prefire` | Reinicia el mapa y carga el entrenamiento de prefire. |
+| `!default` | Vuelve al modo normal y desactiva los plugins de entrenamiento. |
+| `!matchzy` | Reinicia el mapa y carga MatchZy para partidos o scrims. |
+| `!rounds` | Reinicia el mapa y carga Practice Rounds. |
+| `!prefire` | Si Prefire está inactivo, reinicia el mapa y lo carga. Si ya está activo, abre el menú de OpenPrefirePrac. |
 | `!map de_mapa` | Cambia de mapa; por ejemplo, `!map de_mirage`. |
+
+`!modo ...` no está disponible. TukiServerCore tampoco registra `!prac`: MatchZy puede usar ese comando dentro de su propio flujo de práctica.
 
 Los comandos completos de MatchZy están en [Comandos de scrims](COMANDOS_SCRIMS.md).
 
 ## Practice Rounds / Practica Libre
 
-Primero activar `!modo prac`. Después, escribir en el **chat**:
+Primero activar `!rounds`. Después, escribir en el **chat**:
 
 | Comando | Para qué sirve |
 | --- | --- |
@@ -46,8 +48,8 @@ Primero activar `!modo prac`. Después, escribir en el **chat**:
 
 ## Prefire: usar el menú
 
-1. En el **chat**, escribir `!modo prefire` y esperar el reinicio del mapa.
-2. Escribir `!prefire` para abrir el menú.
+1. En el **chat**, escribir `!prefire` y esperar el reinicio del mapa.
+2. Cuando Prefire ya esté activo, escribir `!prefire` nuevamente para abrir el menú.
 3. Elegir en el menú la ruta, dificultad, modo y armas de los bots.
 4. Escribir `!prefire exit` para abandonar la práctica actual.
 

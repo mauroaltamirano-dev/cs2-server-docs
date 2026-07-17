@@ -4,20 +4,11 @@ Esta guía reúne los comandos de MatchZy para partidos, scrims y práctica de u
 
 ## Entrar y activar MatchZy
 
-1. Conectarse al servidor desde la consola de CS2:
-
-   ```text
-   password tuki26
-   connect 190.17.107.4:27015
-   ```
-
-2. Escribir `!matchzy` en el **chat del juego** y esperar que el mapa se reinicie.
+1. Escribir `!matchzy` en el **chat del juego** y esperar que el mapa se reinicie.
 
 ## MatchZy
 
 Usar `!matchzy` para cargarlo. MatchZy acepta estos comandos con `.` y, en la mayoría de los casos, también con `!` (por ejemplo, `.ready` o `!ready`).
-
-TukiServerCore no registra `!prac`. Dentro de MatchZy, ese nombre puede pertenecer al flujo de práctica propio del plugin; la forma documentada y sin ambigüedad es `.prac` o `.tactics`.
 
 ### Durante un partido
 

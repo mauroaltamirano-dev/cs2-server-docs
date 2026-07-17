@@ -7,15 +7,14 @@ Esta guía reúne los comandos generales para conectarse, cambiar el modo del se
 Configurar la contraseña y conectarse con IP desde la consola de CS2:
 
 ```text
-password tuki26
-connect 190.17.107.4:27015
+connect 190.17.107.4:27015; password tuki26
 ```
 
 ## Dónde se escribe cada comando
 
 | Lugar | Uso |
 | --- | --- |
-| **Chat del juego (chat equipo o todos)** | Usar los plugins con comandos que empiezan por `!` o `.`. |
+| **Chat del juego (chat equipo o todos)** | Usar los plugins con comandos que empiezan por `!` o `.` |
 
 ## Comandos globales de TukiServerCore 2.0.0
 
@@ -30,9 +29,7 @@ Estos comandos están desplegados y se escriben en el **chat**.
 | `!rounds` | Reinicia el mapa y carga Practice Rounds. | `@tukiservercore/use` o permiso heredado de ModeRouter |
 | `!prefire` | Si Prefire está inactivo, reinicia el mapa y lo carga. Si ya está activo, abre el menú de OpenPrefirePrac. | `@tukiservercore/use` o permiso heredado de ModeRouter |
 
-`!modo ...` no está disponible. TukiServerCore tampoco registra `!prac`: MatchZy puede usar ese comando dentro de su propio flujo de práctica.
-
-Los comandos completos de MatchZy están en [Comandos de scrims](COMANDOS_SCRIMS.md).
+Los comandos completos de MatchZy están en [Comandos de scrims y prac](COMANDOS_SCRIMS.md).
 
 ### Moderación
 
@@ -53,20 +50,6 @@ TukiServerCore no registra `!ban` de forma deliberada: MatchZy reserva ese nombr
 | `!map <mapa>` | Cambia a un mapa instalado y validado. Acepta el nombre completo, como `de_mirage`, o el atajo `mirage`, que se convierte en `de_mirage`. | `@css/changemap` |
 | `!rcon <comando>` | Ejecuta un comando en la consola del servidor. | `@css/rcon` |
 
-Los jugadores habituales tienen permiso para cambiar de mapa, pero no para ejecutar RCON. La consola del servidor también puede invocar ambos comandos.
-
-TukiServerCore evita colisiones con MatchZy mediante un traspaso explícito: antes de activar MatchZy, libera `!map` y `!rcon`; mientras MatchZy está activo, ese plugin es el propietario de ambos comandos. Al volver a otro modo, TukiServerCore los registra nuevamente como comandos globales.
-
-## Administración desde el panel
-
-La gestión de roles administrativos se realiza únicamente desde el panel, no mediante comandos del chat. Desde allí se puede:
-
-- conceder y revocar administradores;
-- expulsar, matar, banear y desbanear jugadores;
-- iniciar, detener, reiniciar y actualizar CS2;
-- ejecutar comandos autenticados en la consola del servidor.
-
-No existen comandos de chat `!admin`, `!grant_admin` ni `!revoke_admin`.
 
 ## Practice Rounds / Practica Libre
 
@@ -101,7 +84,3 @@ Atajos útiles del **chat**:
 | `!prefire map <mapa>` | Cambia a otro mapa disponible en Prefire si nadie está practicando. |
 | `!prefire exit` | Detiene la práctica actual. |
 | `!prefire help` | Muestra los atajos disponibles. |
-
-## Otros plugins del servidor
-
-- **Round Damage Info:** muestra automáticamente el daño al final de la ronda; no requiere comandos.

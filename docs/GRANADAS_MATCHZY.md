@@ -4,19 +4,13 @@ Esta guía explica cómo practicar, guardar y repetir granadas. Los comandos mar
 
 ## Inicio rápido
 
-1. Activá MatchZy desde el chat:
+1. Entrá al modo práctica:
 
-   ```text
-   !matchzy
    ```
-
-2. Entrá al modo práctica:
-
-   ```text
    .tactics
    ```
 
-3. Acercate a un marcador global del piso y presioná **E**. MatchZy restaura la posición de pie y la dirección de la mira guardada.
+2. Acercate a un marcador global del piso y presioná **E**. MatchZy restaura la posición de pie y la dirección de la mira guardada.
 
 Si hay varias granadas en el mismo lugar, se abre un menú para elegir cuál cargar.
 
@@ -27,7 +21,7 @@ Si hay varias granadas en el mismo lugar, se abre un menú para elegir cuál car
 - Acercate al marcador del piso y presioná **E**.
 - También podés cargarla por nombre:
 
-  ```text
+  ```
   .loadnade smoke_puerta
   ```
 
@@ -41,7 +35,7 @@ Si hay varias granadas en el mismo lugar, se abre un menú para elegir cuál car
 
 > **Solo administradores.** `.globalnades` es un interruptor: activalo antes de guardar y desactivalo inmediatamente después.
 
-```text
+```
 .globalnades
 .savenade smoke_puerta "Jumpthrow desde puerta"
 .globalnades
@@ -55,7 +49,7 @@ La sintaxis es `.savenade <nombre> [descripción]` (`.sn`). Usá un nombre breve
 
 > **Solo administradores.** Para la eliminación posicional, parate sobre el marcador.
 
-```text
+```
 .deletenade
 ```
 
@@ -63,7 +57,7 @@ Repetí `.deletenade` dentro de los **5 segundos** para confirmar. Si hay refere
 
 Para eliminar una referencia por nombre con el flujo heredado:
 
-```text
+```
 .globalnades
 .deletenade smoke_puerta
 .globalnades
@@ -92,13 +86,13 @@ Recordá desactivar `.globalnades` al terminar.
 
 Los binds usan los comandos de consola con el prefijo `css_`. Reemplazá `TECLA` por la tecla que quieras usar:
 
-```text
+```
 bind "TECLA" "css_rethrow"
 ```
 
 Por ejemplo, para repetir la última granada con `mouse5`:
 
-```text
+```
 bind "mouse5" "css_rethrow"
 ```
 
@@ -124,7 +118,7 @@ bind "mouse5" "css_rethrow"
 
 Para practicar una misma lineup rápidamente, podés combinar estos binds:
 
-```text
+```
 bind "mouse5" "css_rethrow"
 bind "mouse4" "css_last"
 ```
@@ -144,14 +138,14 @@ Receta práctica:
 2. Lanzá la siguiente y ejecutá `.lastindex` nuevamente.
 3. Si esa última granada debe salir más tarde, aplicá el retraso **inmediatamente**:
 
-   ```text
+   ```
    .delay 1.5
    ```
 
 4. Repetí el proceso para las demás granadas.
 5. Ejecutá los índices juntos:
 
-   ```text
+   ```
    .throwindex 3 4 5
    ```
 
@@ -174,11 +168,11 @@ Receta práctica:
 
 ## Cómo probar la repetición múltiple
 
-- [ ] Lanzá tres granadas y comprobá sus índices con `.lastindex`.
-- [ ] Dejá dos con retraso `0` y aplicá `.delay 1.5` inmediatamente después de lanzar la tercera.
-- [ ] Ejecutá `.throwindex <i> <j> <k>` con esos índices.
-- [ ] Confirmá que las dos primeras se activan juntas y la tercera aproximadamente 1,5 segundos después.
-- [ ] Verificá que un índice inexistente no pueda reproducirse.
+- [X] Lanzá tres granadas y comprobá sus índices con `.lastindex`.
+- [X] Dejá dos con retraso `0` y aplicá `.delay 1.5` inmediatamente después de lanzar la tercera.
+- [X] Ejecutá `.throwindex <i> <j> <k>` con esos índices.
+- [X] Confirmá que las dos primeras se activan juntas y la tercera aproximadamente 1,5 segundos después.
+- [X] Verificá que un índice inexistente no pueda reproducirse.
 
 Esta lista describe el resultado esperado; no sustituye una prueba en el servidor activo.
 

@@ -69,7 +69,8 @@ Estos comandos requieren permisos de administrador:
 | Comando | Para qué sirve |
 | --- | --- |
 | `.start` | Fuerza el inicio del partido. |
-| `.restart` (`.endmatch`, `.forceend`) | Reinicia o finaliza el partido actual. |
+| `.restart` (`.rr`) | Reinicia el partido actual. |
+| `.endmatch` (`.forceend`) | Finaliza y restablece el partido actual. |
 | `.forcepause` (`.fp`) | Fuerza una pausa que los jugadores no pueden reanudar. |
 | `.forceunpause` (`.fup`) | Fuerza la reanudación del partido. |
 | `.restore <ronda>` | Restaura la copia de seguridad de la ronda indicada. |

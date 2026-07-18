@@ -7,7 +7,7 @@ Esta guía reúne los comandos generales para conectarse, cambiar el modo del se
 Configurar la contraseña y conectarse con IP desde la consola de CS2:
 
 ```text
-connect 190.17.107.4:27015; password tuki26
+password <contraseña>; connect <ip>:27015
 ```
 
 ## Dónde se escribe cada comando
@@ -16,7 +16,7 @@ connect 190.17.107.4:27015; password tuki26
 | --- | --- |
 | **Chat del juego (chat equipo o todos)** | Usar los plugins con comandos que empiezan por `!` o `.` |
 
-## Comandos globales de TukiServerCore 2.0.0
+## Comandos globales de TukiServerCore 2.1.0
 
 Estos comandos están desplegados y se escriben en el **chat**.
 
@@ -28,6 +28,7 @@ Estos comandos están desplegados y se escriben en el **chat**.
 | `!matchzy` | Reinicia el mapa y carga MatchZy para partidos o scrims. | `@tukiservercore/use` o permiso heredado de ModeRouter |
 | `!rounds` | Reinicia el mapa y carga Practice Rounds. | `@tukiservercore/use` o permiso heredado de ModeRouter |
 | `!prefire` | Si Prefire está inactivo, reinicia el mapa y lo carga. Si ya está activo, abre el menú de OpenPrefirePrac. | `@tukiservercore/use` o permiso heredado de ModeRouter |
+| `!retakes` | Reinicia el mapa y carga RetakesPlugin de forma segura. | `@tukiservercore/use` o permiso heredado de ModeRouter |
 
 Los comandos completos de MatchZy están en [Comandos de scrims y prac](COMANDOS_SCRIMS.md).
 
@@ -49,6 +50,8 @@ TukiServerCore no registra `!ban` de forma deliberada: MatchZy reserva ese nombr
 | --- | --- | --- |
 | `!map <mapa>` | Cambia a un mapa instalado y validado. Acepta el nombre completo, como `de_mirage`, o el atajo `mirage`, que se convierte en `de_mirage`. | `@css/changemap` |
 | `!rcon <comando>` | Ejecuta un comando en la consola del servidor. | `@css/rcon` |
+
+En modo MatchZy, TukiServerCore libera `!map` y `!rcon` para evitar comandos duplicados; MatchZy pasa a proporcionar esos nombres con sus propios permisos y comportamiento. Al cambiar a otro modo, TukiServerCore recupera ambos comandos.
 
 
 ## Practice Rounds / Practica Libre
